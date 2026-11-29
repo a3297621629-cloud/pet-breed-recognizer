@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+models/*.keras
+!models/pet_breed_classifier.keras
+models/class_names_37_class_backup.json
+tensorflow_datasets/
+custom_data/
+.streamlit/secrets.toml
